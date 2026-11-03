@@ -1,0 +1,20 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>{{ title }}</title></head>
+<body>
+  <h1>{{ title }}</h1>
+  <p>{{ total }} shipments this week.</p>
+  <table>
+    <tr><th>Status</th><th>Count</th></tr>
+    {% for status, count in by_status|dictsort %}
+    <tr><td>{{ status }}</td><td>{{ count }}</td></tr>
+    {% endfor %}
+  </table>
+  {% if exceptions %}
+  <h2>Exceptions</h2>
+  <ul>
+    {% for s in exceptions %}<li>{{ s.id }}</li>{% endfor %}
+  </ul>
+  {% endif %}
+</body>
+</html>

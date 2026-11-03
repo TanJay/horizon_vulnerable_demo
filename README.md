@@ -28,6 +28,11 @@ Configuration can come from the environment (`PORT`, `CARRIER_URL`,
 `JWT_SECRET`, `TRACKING_WEBHOOK_URL`) or from flags (`--port`,
 `--carrier-url`, `--jwt-secret`, `--tracking-webhook`); flags win.
 
+## Reports
+
+`tools/reports/` holds a small Python job that builds the weekly shipment
+summary for operations. It has its own `requirements.txt` and `Dockerfile`.
+
 ## Deployment
 
 The service is built with the root `Dockerfile` and deployed by Jenkins

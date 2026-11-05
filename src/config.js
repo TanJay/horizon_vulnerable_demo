@@ -7,7 +7,7 @@ const DEFAULTS = {
   port: 8080,
   carrier: {
     baseUrl: 'https://rates.example-carrier.test',
-    timeoutMs: 5000,
+    timeoutMs: 8000,
   },
   auth: {
     issuer: 'shipping-portal',

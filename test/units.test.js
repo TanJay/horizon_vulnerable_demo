@@ -18,7 +18,7 @@ test('config: CLI flags override environment and defaults', () => {
   });
   assert.equal(config.port, 9100);
   assert.equal(config.carrier.baseUrl, 'http://carrier.local');
-  assert.equal(config.carrier.timeoutMs, 5000);
+  assert.equal(config.carrier.timeoutMs, 8000);
   assert.equal(config.auth.secret, SECRET);
   assert.equal(config.auth.issuer, 'shipping-portal');
 });

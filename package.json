@@ -1,6 +1,6 @@
 {
   "name": "shipping-portal",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "description": "Shipping portal API: carrier rate quotes, delivery estimates and shipment tracking.",
   "main": "src/server.js",
   "private": true,
